@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection" vcs="Git" />
+  </component>
+</project>

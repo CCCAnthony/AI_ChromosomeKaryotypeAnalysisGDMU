@@ -1,0 +1,8 @@
+# These must be installed before building Chromeui
+numpy
+scikit-image
+pyqt5-tools
+natsort
+yacs
+imageio
+Pillow

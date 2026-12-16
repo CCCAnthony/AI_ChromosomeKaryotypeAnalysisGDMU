@@ -1,0 +1,33 @@
+###############
+## 
+####
+
+GPU: [0,1]
+
+VERBOSE: True
+
+MODEL:
+  MODE: 'Deblurring'
+  SESSION: 'MPRNet'
+
+# Optimization arguments.
+OPTIM:
+  BATCH_SIZE: 2
+  NUM_EPOCHS: 500
+  # NEPOCH_DECAY: [10]
+  LR_INITIAL: 0.00005
+  LR_MIN: 1e-6
+  # BETA1: 0.9
+
+TRAINING:
+  VAL_AFTER_EVERY: 20
+  RESUME: False
+  TRAIN_PS: 256
+  VAL_PS: 256
+  TRAIN_DIR: './Datasets/data/train' # path to training data
+  VAL_DIR: './Datasets/data/test'    # path to validation data
+  SAVE_DIR: './checkpoints'     # path to save models and images
+  # SAVE_IMAGES: False
+
+#python demo.py --task Deblurring --input_dir ./Deblurring/Datasets/test/input/ --result_dir ./Deblurring/results/12/
+#python train.py

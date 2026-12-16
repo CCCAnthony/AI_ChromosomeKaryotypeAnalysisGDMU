@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="1181cad9-b996-4394-89cf-ba1be01f5678" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/demo/image_demo.py" beforeDir="false" afterPath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/demo/image_demo.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/mmseg/core/evaluation/class_names.py" beforeDir="false" afterPath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/mmseg/core/evaluation/class_names.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/mmseg/core/evaluation/metrics.py" beforeDir="false" afterPath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/mmseg/core/evaluation/metrics.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/mmseg/datasets/cityscapes.py" beforeDir="false" afterPath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/mmseg/datasets/cityscapes.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/mmseg/models/segmentors/base.py" beforeDir="false" afterPath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/mmseg/models/segmentors/base.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/requirements/mminstall.txt" beforeDir="false" afterPath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/requirements/mminstall.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/color.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/gray.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_cityscapes_dataset/gtFine/frankfurt_000000_000294_gtFine_instanceIds.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_cityscapes_dataset/gtFine/frankfurt_000000_000294_gtFine_labelIds.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_cityscapes_dataset/gtFine/frankfurt_000000_000294_gtFine_labelTrainIds.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_cityscapes_dataset/leftImg8bit/frankfurt_000000_000294_leftImg8bit.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/gts/00000_gt.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/gts/00001_gt.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/gts/00002_gt.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/gts/00003_gt.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/gts/00004_gt.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/imgs/00000_img.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/imgs/00001_img.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/imgs/00002_img.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/imgs/00003_img.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/imgs/00004_img.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/splits/train.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_dataset/splits/val.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_isaid_dataset/ann_dir/P0000_0_896_1024_1920_instance_color_RGB.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_isaid_dataset/ann_dir/P0000_0_896_1536_2432_instance_color_RGB.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_isaid_dataset/img_dir/P0000_0_896_1024_1920.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_isaid_dataset/img_dir/P0000_0_896_1536_2432.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_isaid_dataset/splits/train.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_isaid_dataset/splits/val.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_loveda_dataset/ann_dir/0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_loveda_dataset/ann_dir/1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_loveda_dataset/ann_dir/2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_loveda_dataset/img_dir/0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_loveda_dataset/img_dir/1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_loveda_dataset/img_dir/2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_potsdam_dataset/ann_dir/2_10_0_0_512_512.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_potsdam_dataset/img_dir/2_10_0_0_512_512.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_vaihingen_dataset/ann_dir/area1_0_0_512_512.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/pseudo_vaihingen_dataset/img_dir/area1_0_0_512_512.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/data/seg.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_apis/test_single_gpu.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_core/test_layer_decay_optimizer_constructor.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_core/test_optimizer.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_data/test_dataset.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_data/test_dataset_builder.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_data/test_loading.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_data/test_transform.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_data/test_tta.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_digit_version.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_eval_hook.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_inference.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_metrics.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_beit.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_bisenetv1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_bisenetv2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_blocks.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_cgnet.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_erfnet.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_fast_scnn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_hrnet.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_icnet.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_mae.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_mit.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_mobilenet_v3.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_resnest.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_resnet.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_resnext.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_stdc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_swin.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_timm_backbone.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_twins.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_unet.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/test_vit.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_backbones/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_forward.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_ann_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_apc_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_aspp_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_cc_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_da_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_decode_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_dm_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_dnl_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_dpt_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_ema_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_enc_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_fcn_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_gc_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_isa_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_knet_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_lraspp_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_nl_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_ocr_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_point_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_psa_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_psp_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_segformer_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_segmenter_mask_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_setr_mla_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_setr_up_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_stdc_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/test_uper_head.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_heads/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_losses/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_losses/test_ce_loss.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_losses/test_dice_loss.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_losses/test_focal_loss.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_losses/test_lovasz_loss.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_losses/test_utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_necks/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_necks/test_feature2pyramid.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_necks/test_fpn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_necks/test_ic_neck.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_necks/test_jpu.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_necks/test_mla_neck.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_necks/test_multilevel_neck.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_segmentors/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_segmentors/test_cascade_encoder_decoder.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_segmentors/test_encoder_decoder.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_segmentors/utils.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_utils/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_utils/test_embed.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_models/test_utils/test_shape_convert.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_sampler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_utils/test_misc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_utils/test_set_env.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tests/test_utils/test_util_distribution.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tools/test.py" beforeDir="false" afterPath="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh/tools/test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/BboxToolkit" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/_base_/datasets/cityscapes_detection.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/_base_/datasets/cityscapes_instance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/_base_/datasets/coco_detection.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/_base_/datasets/coco_instance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/_base_/datasets/coco_instance_semantic.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/_base_/datasets/deepfashion.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/_base_/datasets/lvis_instance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/_base_/datasets/voc0712.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/_base_/datasets/wider_face.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/_base_/datasets/dior.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/_base_/datasets/dota.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/_base_/datasets/hrsc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/_base_/datasets/isaid.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/_base_/datasets/msra_td500.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/_base_/datasets/rctw17.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/atss_obb/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/double_heads_obb/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/double_heads_obb/dh_faster_rcnn_obb_r50_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/faster_rcnn_obb/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/faster_rcnn_obb/faster_rcnn_obb_r101_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/faster_rcnn_obb/faster_rcnn_obb_r101_fpn_3x_hrsc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/faster_rcnn_obb/faster_rcnn_obb_r50_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/faster_rcnn_obb/faster_rcnn_obb_r50_fpn_3x_hrsc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/fcos_obb/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/fcos_obb/fcos_obb_r50_caffe_fpn_gn-head_4x4_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/gliding_vertex/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/gliding_vertex/gliding_vertex_r101_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/gliding_vertex/gliding_vertex_r101_fpn_3x_hrsc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/gliding_vertex/gliding_vertex_r50_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/gliding_vertex/gliding_vertex_r50_fpn_3x_hrsc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/mask_rcnn/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/mask_rcnn/mask_rcnn_r50_fpn_1x_isaid.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn/faster_rcnn_orpn_r101_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn/faster_rcnn_orpn_r101_fpn_1x_ms_rr_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn/faster_rcnn_orpn_r101_fpn_3x_hrsc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn/faster_rcnn_orpn_r50_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn/faster_rcnn_orpn_r50_fpn_1x_ms_rr_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn/faster_rcnn_orpn_r50_fpn_3x_hrsc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn/illustration.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn/orpn_r101_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn/orpn_r50_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn_beyond/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn_beyond/illustration.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn_beyond/mask_rcnn_orpn_r101_fpn_1x_isaid.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn_beyond/mask_rcnn_orpn_r152_fpn_1x_isaid.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/oriented_rcnn_beyond/mask_rcnn_orpn_r50_fpn_1x_isaid.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/poly_iou_loss/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/poly_iou_loss/retinanet_obb_r50_fpn_giouloss_1x_dota.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/poly_iou_loss/retinanet_obb_r50_fpn_iouloss_1x_dota.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/random_fp/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/random_fp/datasets/01fp_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/random_fp/datasets/03fp_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/random_fp/datasets/05fp_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/random_fp/fcos_obb_r50_caffe_fpn_gn-head_4x4_1x_01fp_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/random_fp/fcos_obb_r50_caffe_fpn_gn-head_4x4_1x_03fp_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/random_fp/fcos_obb_r50_caffe_fpn_gn-head_4x4_1x_05fp_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/retinanet_obb/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/retinanet_obb/retinanet_obb_r101_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/retinanet_obb/retinanet_obb_r101_fpn_2x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/retinanet_obb/retinanet_obb_r101_fpn_3x_hrsc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/retinanet_obb/retinanet_obb_r50_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/retinanet_obb/retinanet_obb_r50_fpn_2x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/retinanet_obb/retinanet_obb_r50_fpn_3x_hrsc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/roi_transformer/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/roi_transformer/faster_rcnn_roitrans_r101_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/roi_transformer/faster_rcnn_roitrans_r101_fpn_3x_hrsc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/roi_transformer/faster_rcnn_roitrans_r50_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/roi_transformer/faster_rcnn_roitrans_r50_fpn_3x_hrsc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/s2anet/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/configs/obb/s2anet/s2anet_r50_fpn_1x_dota10.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/coco_test_12510.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/corruptions_sev_3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/data_pipeline.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/demo.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/dota_demo.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/huge_image_demo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/image_demo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/inference_demo.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/loss_curve.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/mmdet_inference_colab.ipynb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/obbdet_show.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/demo/webcam_demo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docker/Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/Makefile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/api.rst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/changelog.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/compatibility.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/conf.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/config.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/getting_started.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/index.rst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/install.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/make.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/model_zoo.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/oriented_model_starting.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/projects.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/robustness_benchmarking.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/tutorials/data_pipeline.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/tutorials/finetune.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/tutorials/new_dataset.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/docs/tutorials/new_modules.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/mmdet/datasets/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/mmdet/datasets/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/pytest.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/requirements.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/requirements/build.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/requirements/docs.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/requirements/optional.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/requirements/readthedocs.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/requirements/runtime.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/requirements/tests.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/setup.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/async_benchmark.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_anchor.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_assigner.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_async.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_backbone.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_dataset.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_forward.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_fp16.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_heads.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_losses.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_masks.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_necks.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_ops/test_corner_pool.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_ops/test_merge_cells.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_ops/test_nms.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_ops/test_soft_nms.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_ops/test_wrappers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_pipelines/test_formatting.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_pipelines/test_loading.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_pipelines/test_models_aug_test.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_pipelines/test_transform.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_pisa_heads.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_roi_extractor.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tests/test_sampler.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/analyze_logs.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/benchmark.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/browse_dataset.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/coco_error_analysis.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/convert_datasets/cityscapes.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/convert_datasets/pascal_voc.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/detectron2pytorch.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/dist_test.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/dist_train.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/fuse_conv_bn.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/get_flops.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/print_config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/publish_model.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/pytorch2onnx.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/regnet2mmdet.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/robustness_eval.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/slurm_test.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/slurm_train.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/test.py" beforeDir="false" afterPath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/test_robustness.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/train.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chrome_UI_ZZH/UIproject/OBBDetection/tools/upgrade_model_version.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/Chrome_Lib_ZZH/mmseg_zzh" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="2va1lJxe3kW6ylILW7Z04GOgNxO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "E:/DemoTZB/Chrome_UI_ZZH",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-PY-241.17890.14" />
+        <option value="bundled-python-sdk-5b207ade9991-7e9c3bbb6e34-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-241.17890.14" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1181cad9-b996-4394-89cf-ba1be01f5678" name="Changes" comment="" />
+      <created>1744368520779</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1744368520779</updated>
+      <workItem from="1744368521833" duration="21000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
