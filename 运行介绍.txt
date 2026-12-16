@@ -1,0 +1,105 @@
+AB C打分分类模型
+/media/hdd/segmentation/C
+# 激活环境
+conda activate obbdetection
+# 预测
+sh 1.sh
+# 输入输出
+input:input
+output:class
+
+A B打分分类模型
+/media/hdd/segmentation/AB
+# 激活环境
+conda activate obbdetection
+# 预测
+sh 1.sh
+# 输入输出
+input:class/AB_augmented
+output:classAB
+
+去模糊模型
+/media/hdd/segmentation/MPRNet-main
+# 激活环境
+conda activate obbdetection
+# 预测
+sh 1.sh
+# 输入输出
+input:classAB/A
+output:deblurring
+
+去背景模型
+/media/hdd/segmentation/mmsegmentationbeijing
+# 激活环境
+conda activate obbdetection
+# 预测
+sh 1.sh
+# 输入输出
+input:deblurring
+output:result_mask
+
+扣图
+/media/hdd/segmentation/
+# 激活环境
+conda activate obbdetection
+# 预测
+python imgprocess.py
+# 输入输出
+input:deblurring
+result_mask
+output:WP/test-JPEGImages
+
+旋转目标检测模型
+# 激活环境
+conda activate obbdetection
+# 预测
+sh 1.sh
+# 输入输出
+input:WP/test-JPEGImages
+output权重:WP_resultpkl
+output:WP_results
+
+分割模型
+# 激活环境
+conda activate obbdetection
+# 预测
+sh 1.sh
+# 输入输出
+input:WP_results
+output:img_out
+
+扣图
+/media/hdd/segmentation/
+# 激活环境
+conda activate obbdetection
+# 预测
+python seg.py
+# 输入输出
+input:WP_results
+img_out
+output:final
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

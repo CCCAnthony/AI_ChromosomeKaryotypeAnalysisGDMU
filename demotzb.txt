@@ -1,0 +1,14 @@
+# 运行代码
+
+cd /mnt/e/demotzb/chrome_ui_zzh/uiproject/
+
+conda activate zzh3
+
+python mainproject_fullscreen.py
+
+# 库目录
+cd /mnt/e/demotzb/chrome_lib_zzh
+
+# 直接运行
+conda activate zzh3
+python  /mnt/e/demotzb/chrome_ui_zzh/uiproject/mainproject_fullscreen.py
